@@ -16,7 +16,7 @@ LIMIT = 160
 # The beats, in order: the name, the backup role, the punch.
 NAME = "Meet Designated Dasher"
 ROLE = "Santa's backup reindeer"
-PUNCH = "completely sober, quietly resentful, and holding eight tiny sets of sleigh keys for everyone else."
+PUNCH = "sober, resentful, and holding eight tiny sets of sleigh keys."
 
 
 def build_text() -> str:
@@ -37,7 +37,7 @@ def validate(text: str) -> str:
             raise ValueError(f"beat missing from text: {beat}")
     if "backup reindeer" not in text:
         raise ValueError("the line must name a backup reindeer")
-    if not text.endswith("everyone else."):
+    if not text.endswith("sleigh keys."):
         raise ValueError("the laugh must land at the end")
     return text
 

@@ -9,9 +9,8 @@ Entry for the make.fun competition
 
 One line naming the backup:
 
-> Meet Designated Dasher, Santa's backup reindeer: completely
-> sober, quietly resentful, and holding eight tiny sets of
-> sleigh keys for everyone else.
+> Meet Designated Dasher, Santa's backup reindeer: sober,
+> resentful, and holding eight tiny sets of sleigh keys.
 
 No Greg by the phone, no spare with a glowing nose. This backup
 drew the short straw: sober while the other eight enjoy the
